@@ -104,9 +104,9 @@
 #
 # Be advised, RDoc will not detect delegated methods.
 #
-# +forwardable.rb+ provides single-method delegation via the def_delegator and
-# def_delegators methods. For full-class delegation via DelegateClass, see
-# +delegate.rb+.
+# Forwardable delegates individual methods with #def_delegator and #def_delegators.
+# For full-class delegation, use
+# {DelegateClass}[https://github.com/ruby/delegate/blob/master/lib/delegate.rb].
 #
 module Forwardable
   # Version of +forwardable.rb+
